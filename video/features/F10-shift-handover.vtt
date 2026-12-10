@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.305
+Feature 10. Shift handover.
+
+2
+00:00:03.655 --> 00:00:07.655
+How open work passes to the next shift, with a named owner for every item.
+
+3
+00:00:09.255 --> 00:00:15.080
+On the left is Alex, at the end of the day shift. On the right is Jordan, the night shift technician.
+
+4
+00:00:15.430 --> 00:00:19.050
+Alex taps Handover in the bottom bar, then Send handover.
+
+5
+00:00:19.400 --> 00:00:23.215
+Alex chooses the shift, and the next shift technician, Jordan.
+
+6
+00:00:23.565 --> 00:00:27.230
+Alex could also leave it as Whole next shift, with no one named.
+
+7
+00:00:27.580 --> 00:00:31.295
+STRATUM suggests the open work and pending checks from Alex's jobs.
+
+8
+00:00:31.645 --> 00:00:35.280
+Alex selects what to pass on, and gives each item a named owner.
+
+9
+00:00:35.630 --> 00:00:39.825
+Items without a named owner are easy to miss, so every open item should have one.
+
+10
+00:00:40.175 --> 00:00:44.240
+Add a note item adds general notes, for example a noisy dock leveller.
+
+11
+00:00:44.590 --> 00:00:46.810
+Alex taps Send shift handover.
+
+12
+00:00:47.160 --> 00:00:49.830
+On the right, Jordan opens the Inbox.
+
+13
+00:00:50.180 --> 00:00:54.840
+Jordan sees the open work, pending checks, and notes, with the named owner of each item.
+
+14
+00:00:55.190 --> 00:00:57.530
+Jordan taps Acknowledge after reading it.
+
+15
+00:00:59.130 --> 00:01:03.080
+In the portal, Priya, the planner, opens Escalations and handovers.
+
+16
+00:01:03.430 --> 00:01:11.485
+Under Shift handovers, each handover shows the shift, sender, receiver, open work, pending checks, notes, and owners.
+
+17
+00:01:11.835 --> 00:01:16.735
+Priya follows up any handover marked Not acknowledged, and any item whose owner is Unassigned.

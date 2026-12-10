@@ -1,0 +1,107 @@
+1
+00:00:00,600 --> 00:00:05,005
+Feature 4. The AI draft, evidence, and confirming the update.
+
+2
+00:00:05,355 --> 00:00:10,020
+How the draft is checked, how missing fields are fixed, and what the AI check does.
+
+3
+00:00:11,620 --> 00:00:14,280
+Alex has finished the checklist and the work record.
+
+4
+00:00:14,630 --> 00:00:16,870
+Alex taps Review AI draft.
+
+5
+00:00:17,220 --> 00:00:22,380
+The summary is drafted from the steps, readings, findings, repair actions, parts, and labor.
+
+6
+00:00:22,730 --> 00:00:26,735
+Each field shows the source evidence it came from, so Alex can check it.
+
+7
+00:00:27,085 --> 00:00:30,475
+Nothing goes to the CMMS until Alex confirms the update.
+
+8
+00:00:30,825 --> 00:00:33,340
+Below is the list of Missing required fields.
+
+9
+00:00:33,690 --> 00:00:37,865
+This work type needs proof of completion and photo evidence, and both are missing.
+
+10
+00:00:38,215 --> 00:00:41,670
+The list is built by rules from the work type, not by AI.
+
+11
+00:00:42,020 --> 00:00:48,390
+Some work types allow a documented exception, a written reason why a field is missing. Planners see every exception.
+
+12
+00:00:48,740 --> 00:00:52,555
+Alex taps Fix, which jumps to the Evidence section of the work order.
+
+13
+00:00:52,905 --> 00:00:55,885
+Evidence holds photos, video, and voice notes.
+
+14
+00:00:56,235 --> 00:01:00,325
+Alex turns on Mark next item as proof of completion, and adds a photo.
+
+15
+00:01:00,675 --> 00:01:03,760
+The photo is saved, and labelled Proof of completion.
+
+16
+00:01:04,110 --> 00:01:06,405
+Alex taps AI check on the photo.
+
+17
+00:01:06,755 --> 00:01:11,810
+The AI check compares the photo with the approved steps, and with the last PM on the same asset.
+
+18
+00:01:12,160 --> 00:01:18,840
+Here it reports a possible issue. Belt edge wear appears to have progressed since work order 103013.
+
+19
+00:01:19,190 --> 00:01:26,150
+The result is labelled Mock vision model, because the AI is simulated in this demo. This is change request CR-04.
+
+20
+00:01:26,500 --> 00:01:32,675
+Alex decides. Raise as red flag adds it to the work order. The AI never marks a step as done.
+
+21
+00:01:33,025 --> 00:01:35,505
+Alex taps Review AI draft again.
+
+22
+00:01:35,855 --> 00:01:39,945
+The missing fields are gone, and the summary says proof of completion is attached.
+
+23
+00:01:40,295 --> 00:01:44,125
+Alex reads the whole draft once more, and corrects anything that is wrong.
+
+24
+00:01:44,475 --> 00:01:46,755
+Then Alex taps Confirm the update.
+
+25
+00:01:47,105 --> 00:01:52,290
+The screen shows Update confirmed, with the status Confirmed, and the CMMS sync status.
+
+26
+00:01:52,640 --> 00:01:57,450
+A confirmed work order is read only. Later corrections go through new corrective work.
+
+27
+00:01:57,800 --> 00:02:03,990
+Alex could also tap Turn into short guide, to propose a guide from this fix. Feature 13 shows that.

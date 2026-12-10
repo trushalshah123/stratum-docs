@@ -1,0 +1,67 @@
+1
+00:00:00,600 --> 00:00:03,805
+Feature 14. Root cause analysis.
+
+2
+00:00:04,155 --> 00:00:09,145
+How the reliability engineer reviews the timeline and the draft fishbone, and verifies causes.
+
+3
+00:00:10,745 --> 00:00:15,350
+Omar Haddad is the reliability engineer. The Overview opens after sign in.
+
+4
+00:00:15,700 --> 00:00:22,765
+The cards count RCA drafts, RCAs in review, approved RCAs, unverified causes, and open reliability reviews.
+
+5
+00:00:23,115 --> 00:00:30,550
+Recent alarms list the time, asset, code, message, and severity. Alarms are context only, and never change work orders.
+
+6
+00:00:30,900 --> 00:00:33,050
+Omar opens RCA drafts.
+
+7
+00:00:33,400 --> 00:00:40,050
+The list shows the asset, the work order, the status, the number of candidate causes, and how many are unverified.
+
+8
+00:00:40,400 --> 00:00:43,225
+Omar opens RCA 0001.
+
+9
+00:00:43,575 --> 00:00:45,810
+The problem statement says what failed.
+
+10
+00:00:46,160 --> 00:00:51,475
+The RCA timeline is built from work history, alarms, and readings, in date order.
+
+11
+00:00:51,825 --> 00:00:58,490
+The draft fishbone groups candidate causes by category: people, machine, method, material, measurement, and environment.
+
+12
+00:00:58,840 --> 00:01:02,625
+Each candidate cause shows its evidence, and starts as Unverified.
+
+13
+00:01:02,975 --> 00:01:06,510
+Approve RCA stays disabled while any cause is unverified.
+
+14
+00:01:06,860 --> 00:01:09,810
+Omar verifies each cause that the evidence supports.
+
+15
+00:01:10,160 --> 00:01:14,345
+A cause can also be rejected with a note, and Add cause adds one that is missing.
+
+16
+00:01:14,695 --> 00:01:18,555
+With no unverified causes left, Omar clicks Approve RCA.
+
+17
+00:01:18,905 --> 00:01:23,280
+The draft is AI assisted. Verifying and approving are human decisions.

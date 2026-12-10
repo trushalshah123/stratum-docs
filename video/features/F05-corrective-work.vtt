@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.500
+Feature 5. New corrective work.
+
+2
+00:00:03.850 --> 00:00:07.535
+How a technician asks for more work, and how the planner approves it.
+
+3
+00:00:09.135 --> 00:00:14.385
+On the left is Alex on the phone. On the right is Priya, the planner, in the web portal.
+
+4
+00:00:14.735 --> 00:00:18.820
+During the PM, Alex sees that the belt must be replaced at the next stop.
+
+5
+00:00:19.170 --> 00:00:22.095
+Alex taps Request corrective work on the work order.
+
+6
+00:00:22.445 --> 00:00:25.565
+Alex enters a title, and a description of the problem.
+
+7
+00:00:25.915 --> 00:00:29.640
+Alex chooses a priority: low, medium, high, or urgent.
+
+8
+00:00:29.990 --> 00:00:34.280
+Alex taps Send for approval. The request goes to the planner as pending.
+
+9
+00:00:34.630 --> 00:00:37.120
+Nothing is created in the CMMS yet.
+
+10
+00:00:37.470 --> 00:00:42.805
+Priya opens Corrective work. The tabs filter Pending, Approved, and Rejected requests.
+
+11
+00:00:43.155 --> 00:00:45.115
+Priya clicks the new request.
+
+12
+00:00:45.465 --> 00:00:50.345
+Priya reads the description, the asset, the source work order, and who asked for it.
+
+13
+00:00:50.695 --> 00:00:55.760
+To approve, Priya clicks Approve and create work order. An optional note can be added.
+
+14
+00:00:56.110 --> 00:01:00.790
+The approved request becomes a Repair work order in the CMMS, created only once.
+
+15
+00:01:01.140 --> 00:01:05.210
+To reject instead, a note is required, so the technician knows why.
+
+16
+00:01:05.560 --> 00:01:11.140
+A confirmed work order is never edited to add work. New work always goes through this request and approval.

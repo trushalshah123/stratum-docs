@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.735
+Feature 16. Site admin setup.
+
+2
+00:00:04.085 --> 00:00:08.825
+Users and site access, work types, checklists, documents, and the audit history.
+
+3
+00:00:10.425 --> 00:00:14.855
+Dana Brooks is the site admin. Users and site access opens after sign in.
+
+4
+00:00:15.205 --> 00:00:18.930
+The list shows each person's name, role, sites, and status.
+
+5
+00:00:19.280 --> 00:00:22.980
+Add user opens a form for the name, email, role, and sites.
+
+6
+00:00:23.330 --> 00:00:29.720
+Site access also limits what the AI Assistant can retrieve for that person. That is why Alex does not see Riverside.
+
+7
+00:00:30.070 --> 00:00:33.280
+Work types and fields sets what a complete work order needs.
+
+8
+00:00:33.630 --> 00:00:40.550
+For each work type, Dana ticks the required fields, and the required evidence: photo, video, voice note, or document.
+
+9
+00:00:40.900 --> 00:00:46.185
+Allow documented exception decides if technicians may confirm with missing items, when they write down why.
+
+10
+00:00:46.535 --> 00:00:49.830
+A work order cannot be confirmed until everything ticked is present.
+
+11
+00:00:50.180 --> 00:00:54.610
+Checklists lists the approved job plans, with revision, steps, and status.
+
+12
+00:00:54.960 --> 00:01:01.300
+Opening one shows its steps, reading limits, and safety critical flags. These drive red flags and Expert Mode.
+
+13
+00:01:01.650 --> 00:01:05.745
+Manuals and documents lists the manuals, procedures, and job plans.
+
+14
+00:01:06.095 --> 00:01:11.150
+Only approved documents are used by the AI Assistant, and every answer cites the title and revision.
+
+15
+00:01:11.500 --> 00:01:17.375
+Audit history shows the latest recorded actions: what was done, on which record, by whom, and when.
+
+16
+00:01:17.725 --> 00:01:23.920
+Every confirmation, approval, sync, and escalation writes an audit event. The entity filter narrows the list.

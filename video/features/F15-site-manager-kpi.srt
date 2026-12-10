@@ -1,0 +1,75 @@
+1
+00:00:00,600 --> 00:00:03,980
+Feature 15. The site manager's KPI.
+
+2
+00:00:04,330 --> 00:00:08,670
+PM labor hours saved, how it is calculated, and work order quality.
+
+3
+00:00:10,270 --> 00:00:15,035
+Grace Miller is the site manager. PM labor hours saved opens after sign in.
+
+4
+00:00:15,385 --> 00:00:19,275
+The headline shows the hours saved, and the percent reduction per PM.
+
+5
+00:00:19,625 --> 00:00:28,015
+Below are the numbers behind it: PMs after go live, the baseline average per PM, the new average per PM, and PMs with missing actual hours.
+
+6
+00:00:28,365 --> 00:00:33,235
+The chart shows average actual hours per PM by month, baseline against after go live.
+
+7
+00:00:33,585 --> 00:00:36,680
+How it is calculated explains the method in plain words.
+
+8
+00:00:37,030 --> 00:00:41,675
+If the baseline method is not approved yet, a notice says the result does not count yet.
+
+9
+00:00:42,025 --> 00:00:43,990
+Grace opens Matched groups.
+
+10
+00:00:44,340 --> 00:00:48,500
+Each row is the same asset and the same job plan, before and after go live.
+
+11
+00:00:48,850 --> 00:00:53,305
+It shows PM counts and averages for both periods, and the hours saved per group.
+
+12
+00:00:53,655 --> 00:00:57,705
+PMs with missing actual hours are flagged, and left out of the averages.
+
+13
+00:00:58,055 --> 00:01:00,065
+Grace opens Baseline method.
+
+14
+00:01:00,415 --> 00:01:06,300
+It states the baseline period, the match rule, the inclusion rule, the go live date, and the measure.
+
+15
+00:01:06,650 --> 00:01:12,000
+When Grace agrees it is fair, Grace clicks Approve baseline method, and the approver's name is recorded.
+
+16
+00:01:12,350 --> 00:01:14,625
+Finally, Work order quality.
+
+17
+00:01:14,975 --> 00:01:20,700
+It shows confirmed updates, how many were complete the first time, and how many used a documented exception.
+
+18
+00:01:21,050 --> 00:01:24,110
+The sync counts show synced, pending, and needs review.
+
+19
+00:01:24,460 --> 00:01:30,395
+By work type shows the exception rate for each type. A high rate may mean the required fields do not fit the job.

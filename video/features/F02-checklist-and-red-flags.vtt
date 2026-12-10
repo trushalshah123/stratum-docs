@@ -1,0 +1,85 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.465
+Feature 2. The approved checklist.
+
+2
+00:00:03.815 --> 00:00:07.355
+How to work the steps, record readings, and how red flags work.
+
+3
+00:00:08.955 --> 00:00:16.495
+Alex opens work order 104201, the monthly PM on inbound conveyor drive CNV-NDC-014.
+
+4
+00:00:16.845 --> 00:00:21.510
+Tapping Start job sets the status to In progress, and opens the checklist for input.
+
+5
+00:00:21.860 --> 00:00:26.720
+The checklist header shows the job plan code and revision, and says it is the approved checklist.
+
+6
+00:00:27.070 --> 00:00:28.835
+Steps are worked in order.
+
+7
+00:00:29.185 --> 00:00:33.400
+The first step is lockout and tagout. It is marked safety critical.
+
+8
+00:00:33.750 --> 00:00:39.285
+A safety critical step must be confirmed before going on. Alex taps the box to mark it done.
+
+9
+00:00:39.635 --> 00:00:42.335
+Next, Alex confirms the guard step.
+
+10
+00:00:42.685 --> 00:00:47.885
+Step three is a reading: drive belt deflection, with an approved range of 8 to 12 millimetres.
+
+11
+00:00:48.235 --> 00:00:50.970
+Alex types 15, and taps Save.
+
+12
+00:00:51.320 --> 00:00:55.535
+15 is outside the approved range, so a red flag appears straight away.
+
+13
+00:00:55.885 --> 00:00:59.275
+The red flag names the step, the reading, and the approved range.
+
+14
+00:00:59.625 --> 00:01:04.255
+It also shows the next approved action: adjust the belt tension, and measure again.
+
+15
+00:01:04.605 --> 00:01:09.975
+Red flags come from fixed rules, not from AI. That keeps safety checks predictable.
+
+16
+00:01:10.325 --> 00:01:13.435
+AI only helps to explain the issue in plain words.
+
+17
+00:01:13.785 --> 00:01:17.820
+Alex adjusts the belt, and enters the new reading: 10 millimetres.
+
+18
+00:01:18.170 --> 00:01:21.540
+The reading is now in range, so the red flag clears.
+
+19
+00:01:21.890 --> 00:01:24.565
+The step counter shows how many steps are done.
+
+20
+00:01:24.915 --> 00:01:32.675
+At the end, the checklist repeats the rule. Out of range readings, missed steps, and unconfirmed safety critical steps all raise a red flag.
+
+21
+00:01:33.025 --> 00:01:37.845
+A red flag can also be confirmed or escalated in Expert Mode, which feature 9 covers.

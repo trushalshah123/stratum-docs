@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.460
+Feature 8. The AI Assistant.
+
+2
+00:00:03.810 --> 00:00:07.730
+How to ask questions, and why every answer cites an approved source.
+
+3
+00:00:09.330 --> 00:00:11.670
+Alex taps Assistant in the bottom bar.
+
+4
+00:00:12.020 --> 00:00:16.520
+Alex can ask by voice or by text, about a job, an asset, or a part.
+
+5
+00:00:16.870 --> 00:00:19.295
+Suggested questions help to get started.
+
+6
+00:00:19.645 --> 00:00:22.420
+Alex asks for the torque for the motor mount bolts.
+
+7
+00:00:22.770 --> 00:00:26.125
+The answer cites its sources with numbers, like one and two.
+
+8
+00:00:26.475 --> 00:00:31.470
+Sources, under the answer, show each document or job plan, with its revision.
+
+9
+00:00:31.820 --> 00:00:35.300
+Read aloud speaks the answer, which helps when hands are busy.
+
+10
+00:00:35.650 --> 00:00:38.625
+Next, Alex asks if the bearing is in stock.
+
+11
+00:00:38.975 --> 00:00:42.350
+The Assistant answers from the part record, again with a source.
+
+12
+00:00:42.700 --> 00:00:44.545
+Now an unclear question.
+
+13
+00:00:44.895 --> 00:00:53.570
+When a question is unclear, or no approved record answers it, the Assistant says so, and asks which asset or work order Alex means. It does not guess.
+
+14
+00:00:53.920 --> 00:00:59.735
+The Assistant uses only approved documents and records that Alex is allowed to see. It never changes a record.
+
+15
+00:01:00.085 --> 00:01:04.345
+From here, Alex can also start Expert Mode, which is the next feature.

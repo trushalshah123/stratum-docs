@@ -1,0 +1,67 @@
+1
+00:00:00,600 --> 00:00:04,415
+Feature 3. Live machine data, and the work record.
+
+2
+00:00:04,765 --> 00:00:09,600
+How to read live values, and record findings, labor, repair actions, and parts.
+
+3
+00:00:11,200 --> 00:00:16,245
+On the work order, the Live machine data card shows the machine status, for example Running.
+
+4
+00:00:16,595 --> 00:00:22,040
+It shows live values: bearing temperature, vibration velocity, belt deflection, and motor current.
+
+5
+00:00:22,390 --> 00:00:26,275
+Each value has its limit underneath, so Alex can see what is normal.
+
+6
+00:00:26,625 --> 00:00:31,310
+The feed is simulated and read only. This is change request CR-05.
+
+7
+00:00:31,660 --> 00:00:39,395
+STRATUM cannot operate the machine. Machine control, CR-06, is deliberately not built, and a notice explains why.
+
+8
+00:00:39,745 --> 00:00:44,735
+Now the work record. Under Findings, Alex types what was observed on the asset.
+
+9
+00:00:45,085 --> 00:00:50,005
+Alex picks a severity, low, medium, or high, and taps Add finding.
+
+10
+00:00:50,355 --> 00:00:55,515
+Under Labor, Alex enters the hours worked, 1.5, and taps Add labor.
+
+11
+00:00:55,865 --> 00:01:00,645
+Under Repair actions, Alex describes what was done, and taps Add repair action.
+
+12
+00:01:00,995 --> 00:01:04,615
+Under Parts used, Alex adds each part fitted on the asset.
+
+13
+00:01:04,965 --> 00:01:07,955
+Alex scans the part barcode, or types it in.
+
+14
+00:01:08,305 --> 00:01:12,245
+Then Alex checks the quantity and the installation date, and adds the part.
+
+15
+00:01:12,595 --> 00:01:17,490
+The part usage is linked to the asset and the work order, so stock and usage history stay correct.
+
+16
+00:01:17,840 --> 00:01:21,585
+If no parts were used, Alex turns on No parts used instead.
+
+17
+00:01:21,935 --> 00:01:26,930
+Complete parts data matters, because it feeds the reorder risk that planners see in feature 12.

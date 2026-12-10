@@ -1,0 +1,59 @@
+1
+00:00:00,600 --> 00:00:04,210
+Feature 13. Short guides and training clips.
+
+2
+00:00:04,560 --> 00:00:07,680
+How a good fix becomes approved, reusable know how.
+
+3
+00:00:09,280 --> 00:00:12,175
+Short guides turn a good fix into reusable know how.
+
+4
+00:00:12,525 --> 00:00:17,060
+On the left, Alex opens a confirmed work order: the dock leveller hose repair.
+
+5
+00:00:17,410 --> 00:00:19,605
+Alex taps Turn into short guide.
+
+6
+00:00:19,955 --> 00:00:24,140
+AI drafts the steps from the confirmed work, and Alex sends it for approval.
+
+7
+00:00:24,490 --> 00:00:27,160
+On the right, Priya opens Short guides.
+
+8
+00:00:27,510 --> 00:00:31,055
+The tabs show Awaiting approval, Approved, and Drafts.
+
+9
+00:00:31,405 --> 00:00:35,010
+Priya clicks the guide, to read its steps and its source work order.
+
+10
+00:00:35,360 --> 00:00:40,885
+If the steps are correct, Priya clicks Approve. To reject, a review note is required.
+
+11
+00:00:41,235 --> 00:00:44,100
+Only approved guides can be reused by technicians.
+
+12
+00:00:45,700 --> 00:00:48,360
+The reliability engineer can approve guides too.
+
+13
+00:00:48,710 --> 00:00:53,635
+Omar reads each guide or training clip, with its asset type, author, and source work order.
+
+14
+00:00:53,985 --> 00:00:59,055
+Omar checks that every step is correct and safe, then clicks Approve, or Reject if it is wrong.
+
+15
+00:00:59,405 --> 00:01:04,070
+AI drafts, and a person approves. Nothing is reused before approval.

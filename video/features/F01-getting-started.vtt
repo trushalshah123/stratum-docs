@@ -1,0 +1,93 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.155
+Feature 1. Getting started.
+
+2
+00:00:03.505 --> 00:00:07.120
+How to sign in, and how the technician reads the My jobs screen.
+
+3
+00:00:08.720 --> 00:00:12.090
+Open the STRATUM web address, and the Sign in page opens.
+
+4
+00:00:12.440 --> 00:00:15.450
+On the left, type your work email and password.
+
+5
+00:00:15.800 --> 00:00:21.215
+In this demo, every user has the same password: Demo, at sign, one two three.
+
+6
+00:00:21.565 --> 00:00:25.110
+On the right is the Demo logins list, with one button per person.
+
+7
+00:00:25.460 --> 00:00:30.890
+Alex is a technician, Priya is a planner or supervisor, and Omar is a reliability engineer.
+
+8
+00:00:31.240 --> 00:00:34.505
+Grace is the site manager, and Dana is the site admin.
+
+9
+00:00:34.855 --> 00:00:41.120
+A notice explains change request CR-02. Machine operators wearing the glasses are not part of this demo.
+
+10
+00:00:41.470 --> 00:00:44.070
+We sign in as Alex, the technician.
+
+11
+00:00:45.670 --> 00:00:48.985
+Technicians land on My jobs, with the date and a greeting.
+
+12
+00:00:49.335 --> 00:00:55.640
+The counters at the top show assigned jobs, jobs in progress, open red flags, and updates waiting to sync.
+
+13
+00:00:55.990 --> 00:01:00.185
+More counters show updates that need review, and new handovers in the inbox.
+
+14
+00:01:00.535 --> 00:01:05.165
+The filters narrow the list: All, To do, In progress, and Done.
+
+15
+00:01:05.515 --> 00:01:08.265
+Each card is one work order from the CMMS.
+
+16
+00:01:08.615 --> 00:01:11.960
+It shows the work order number, the priority, and the status.
+
+17
+00:01:12.310 --> 00:01:18.725
+The status moves from Assigned, to In progress, Draft ready, Confirmed, and finally Synced to CMMS.
+
+18
+00:01:19.075 --> 00:01:24.325
+The card also shows the asset, the work type, how many steps are done, and the due date.
+
+19
+00:01:24.675 --> 00:01:27.395
+The bar at the bottom is on every technician screen.
+
+20
+00:01:27.745 --> 00:01:32.295
+It has My jobs, Scan, Assistant, Handover, and Sync.
+
+21
+00:01:32.645 --> 00:01:37.225
+Alex only sees jobs at Northgate, because the site admin sets site access.
+
+22
+00:01:37.575 --> 00:01:39.660
+Tap a card to open the work order.
+
+23
+00:01:40.010 --> 00:01:45.300
+The work order shows the description, the asset, and the site, so Alex knows the job before starting.

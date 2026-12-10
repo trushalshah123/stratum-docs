@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STRATUM POC – feature videos</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+:root{color-scheme:light dark;--bg:light-dark(#f4f7f6,#0b1514);--card:light-dark(#fff,#13211f);--ink:light-dark(#10201e,#e6efed);--mute:light-dark(#566664,#9fb2af);--line:light-dark(#dfe7e5,#24403c);--teal:#0f3d3a;--amber:#e39a2f;--hi:light-dark(#dcebe8,#20403b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--teal);color:#fff;padding:clamp(22px,4vw,44px) max(5vw,16px) clamp(18px,3vw,28px)}
+header .wrap,main{max-width:1320px;margin:0 auto}
+.brand{font-weight:700;color:var(--amber);font-size:15px} .brand a{color:inherit}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.05;margin:8px 0 10px;text-wrap:balance}
+header p{margin:0;max-width:75ch;color:#cfe0dd}
+main{padding:clamp(18px,3vw,36px) max(5vw,16px) 56px;display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:22px;align-items:start}
+video{width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;display:block}
+.now{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.now h2{margin:0;font-size:22px} .now .role{color:var(--mute);font-size:14px;margin:2px 0 10px}
+.now ul{margin:0 0 12px;padding-left:20px} .now a{color:inherit;font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:10px} .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);text-decoration:none}
+.links a.primary{background:var(--teal);color:#fff;border-color:var(--teal)}
+nav{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;max-height:calc(100vh - 40px);overflow:auto;position:sticky;top:20px}
+nav h2{font-size:15px;margin:8px 10px} nav ol{list-style:none;margin:0;padding:0}
+nav button{display:flex;gap:10px;width:100%;min-height:52px;align-items:center;text-align:left;border:0;background:none;color:var(--ink);font:inherit;padding:6px 10px;border-radius:8px;cursor:pointer}
+nav button:hover,nav button:focus-visible{background:light-dark(#e8f1ef,#1b302d);outline:none} nav button.on{background:var(--hi)}
+.n{flex:none;font-variant-numeric:tabular-nums;color:var(--amber);font-weight:700;width:1.6em}
+.t{flex:1;display:flex;flex-direction:column;line-height:1.25} .t b{font-weight:600;font-size:14px} .t small{color:var(--mute);font-size:12px}
+time{flex:none;font-variant-numeric:tabular-nums;color:var(--mute);font-size:13px}
+.note{font-size:13px;color:var(--mute);margin:12px 2px 0}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)} nav{position:static;max-height:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand"><a href="../../index.html">STRATUM · Smart Maintenance</a></div>
+<h1>Feature videos</h1>
+<p>17 short videos, one per feature of the Phase 1 proof of concept, 24 minutes in total. Each one shows the screens step by step, with narration and English subtitles. Demo data only; the CMMS, AI, speech, glasses and live machine data are simulated.</p>
+</div></header>
+<main>
+<section>
+<video id="v" controls preload="metadata" playsinline></video>
+<div class="now"><h2 id="t"></h2><div class="role" id="r"></div><ul id="b"></ul>
+<div class="links"><a class="primary" id="g" href="#">Read this in the user guide</a><a id="d" href="#" download>Download MP4</a><a id="s" href="#" download>Subtitles (.srt)</a></div></div>
+<p class="note">Tip: the next feature starts when one ends. The full 6-minute walkthrough is on the <a href="../../index.html">main page</a>.</p>
+</section>
+<nav aria-label="Feature videos"><h2>All features</h2><ol>
+<li><button data-i="0" aria-label="Play feature 1: Getting started"><span class="n">01</span><span class="t"><b>Getting started</b><small>Technician</small></span><time>1:46</time></button></li>
+<li><button data-i="1" aria-label="Play feature 2: Checklist, readings and red flags"><span class="n">02</span><span class="t"><b>Checklist, readings and red flags</b><small>Technician</small></span><time>1:38</time></button></li>
+<li><button data-i="2" aria-label="Play feature 3: Live machine data and the work record"><span class="n">03</span><span class="t"><b>Live machine data and the work record</b><small>Technician</small></span><time>1:27</time></button></li>
+<li><button data-i="3" aria-label="Play feature 4: AI draft, evidence and confirming the update"><span class="n">04</span><span class="t"><b>AI draft, evidence and confirming the update</b><small>Technician</small></span><time>2:04</time></button></li>
+<li><button data-i="4" aria-label="Play feature 5: New corrective work and approval"><span class="n">05</span><span class="t"><b>New corrective work and approval</b><small>Technician + Planner</small></span><time>1:12</time></button></li>
+<li><button data-i="5" aria-label="Play feature 6: Sync status, lost connection and conflicts"><span class="n">06</span><span class="t"><b>Sync status, lost connection and conflicts</b><small>Technician + Admin + Planner</small></span><time>1:47</time></button></li>
+<li><button data-i="6" aria-label="Play feature 7: Scan an asset or a part"><span class="n">07</span><span class="t"><b>Scan an asset or a part</b><small>Technician</small></span><time>1:01</time></button></li>
+<li><button data-i="7" aria-label="Play feature 8: AI Assistant with cited sources"><span class="n">08</span><span class="t"><b>AI Assistant with cited sources</b><small>Technician</small></span><time>1:05</time></button></li>
+<li><button data-i="8" aria-label="Play feature 9: Expert Mode guided maintenance"><span class="n">09</span><span class="t"><b>Expert Mode guided maintenance</b><small>Technician</small></span><time>1:07</time></button></li>
+<li><button data-i="9" aria-label="Play feature 10: Shift handover"><span class="n">10</span><span class="t"><b>Shift handover</b><small>Technician + Planner</small></span><time>1:17</time></button></li>
+<li><button data-i="10" aria-label="Play feature 11: Glasses view and escalations"><span class="n">11</span><span class="t"><b>Glasses view and escalations</b><small>Technician + Planner + Reliability</small></span><time>1:31</time></button></li>
+<li><button data-i="11" aria-label="Play feature 12: Planner overview and reorder risk"><span class="n">12</span><span class="t"><b>Planner overview and reorder risk</b><small>Planner / Supervisor</small></span><time>1:15</time></button></li>
+<li><button data-i="12" aria-label="Play feature 13: Short guides and training clips"><span class="n">13</span><span class="t"><b>Short guides and training clips</b><small>Technician + Planner + Reliability</small></span><time>1:05</time></button></li>
+<li><button data-i="13" aria-label="Play feature 14: Root cause analysis"><span class="n">14</span><span class="t"><b>Root cause analysis</b><small>Reliability Engineer</small></span><time>1:24</time></button></li>
+<li><button data-i="14" aria-label="Play feature 15: PM labor hours saved and work order quality"><span class="n">15</span><span class="t"><b>PM labor hours saved and work order quality</b><small>Site Manager</small></span><time>1:31</time></button></li>
+<li><button data-i="15" aria-label="Play feature 16: Users, work types, checklists, documents, audit"><span class="n">16</span><span class="t"><b>Users, work types, checklists, documents, audit</b><small>Site Admin</small></span><time>1:24</time></button></li>
+<li><button data-i="16" aria-label="Play feature 17: Client change requests and the AI map"><span class="n">17</span><span class="t"><b>Client change requests and the AI map</b><small>Site Admin</small></span><time>1:24</time></button></li>
+</ol></nav>
+</main>
+<script>
+const C = [{"file": "F01-getting-started", "title": "Getting started", "role": "Technician", "sub": "Sign in and My jobs", "bullets": ["Sign in with email or a demo login", "Read the My jobs counters and filters", "Open a work order"], "guide": "start"}, {"file": "F02-checklist-and-red-flags", "title": "Checklist, readings and red flags", "role": "Technician", "sub": "Work order 104201", "bullets": ["Start the job", "Confirm safety-critical steps", "Record readings and see a red flag"], "guide": "tech"}, {"file": "F03-live-data-and-work-record", "title": "Live machine data and the work record", "role": "Technician", "sub": "Findings, labor, repairs and parts", "bullets": ["Read the live machine data card", "Add findings, labor and repair actions", "Record the parts used"], "guide": "tech"}, {"file": "F04-ai-draft-evidence-confirm", "title": "AI draft, evidence and confirming the update", "role": "Technician", "sub": "Review, fix, confirm", "bullets": ["Review the AI draft and missing fields", "Add proof of completion and use AI check", "Confirm the update"], "guide": "tech"}, {"file": "F05-corrective-work", "title": "New corrective work and approval", "role": "Technician + Planner", "sub": "Request, approve, create", "bullets": ["Request corrective work from the field", "Planner approves or rejects", "Work order created in the CMMS once"], "guide": "tech"}, {"file": "F06-sync-and-conflicts", "title": "Sync status, lost connection and conflicts", "role": "Technician + Admin + Planner", "sub": "Pending, synced, needs review", "bullets": ["Read the sync status", "Work through a lost connection", "Resolve a conflicting revision"], "guide": "tech"}, {"file": "F07-scan-asset-or-part", "title": "Scan an asset or a part", "role": "Technician", "sub": "Asset details and part stock", "bullets": ["Scan an asset tag", "Read open work, readings and history", "Scan a part barcode"], "guide": "tech"}, {"file": "F08-ai-assistant", "title": "AI Assistant with cited sources", "role": "Technician", "sub": "Ask by voice or text", "bullets": ["Ask about a job, asset or part", "Check the cited sources", "See how unclear questions are handled"], "guide": "tech"}, {"file": "F09-expert-mode", "title": "Expert Mode guided maintenance", "role": "Technician", "sub": "Live step checks", "bullets": ["Step-by-step guidance", "Red flag with next approved action", "Notes and spoken guidance"], "guide": "tech"}, {"file": "F10-shift-handover", "title": "Shift handover", "role": "Technician + Planner", "sub": "Send, read, acknowledge", "bullets": ["Pass open work to the next shift", "Give every item a named owner", "Acknowledge and follow up"], "guide": "tech"}, {"file": "F11-glasses-and-escalations", "title": "Glasses view and escalations", "role": "Technician + Planner + Reliability", "sub": "Hands-free steps", "bullets": ["One step at a time in large type", "Voice prompts and red flags", "Escalate to supervisor or reliability"], "guide": "tech"}, {"file": "F12-planner-overview-and-parts", "title": "Planner overview and reorder risk", "role": "Planner / Supervisor", "sub": "What needs attention", "bullets": ["Read the overview cards", "Check documented exceptions", "Use parts reorder risk"], "guide": "planner"}, {"file": "F13-short-guides", "title": "Short guides and training clips", "role": "Technician + Planner + Reliability", "sub": "From fix to approved reuse", "bullets": ["Turn a confirmed fix into a guide", "Planner approves or rejects", "Only approved guides are reused"], "guide": "planner"}, {"file": "F14-rca", "title": "Root cause analysis", "role": "Reliability Engineer", "sub": "Timeline, fishbone, causes", "bullets": ["Read the RCA timeline", "Check the draft fishbone", "Verify causes and approve"], "guide": "reliability"}, {"file": "F15-site-manager-kpi", "title": "PM labor hours saved and work order quality", "role": "Site Manager", "sub": "The Phase 1 KPI", "bullets": ["Read the KPI and how it is calculated", "Check matched groups and approve the method", "Check work order quality"], "guide": "manager"}, {"file": "F16-site-admin-setup", "title": "Users, work types, checklists, documents, audit", "role": "Site Admin", "sub": "Who can do what", "bullets": ["Users and site access", "Required fields per work type", "Checklists, documents and audit history"], "guide": "admin"}, {"file": "F17-change-requests-and-ai-map", "title": "Client change requests and the AI map", "role": "Site Admin", "sub": "CR-01 to CR-06", "bullets": ["What each change request shows", "Where AI is used", "Where fixed rules are used instead"], "guide": "cr"}];
+const v = document.getElementById('v'), btns = [...document.querySelectorAll('nav button')];
+let cur = 0;
+function load(i, play) {
+  cur = i; const c = C[i];
+  v.innerHTML = `<source src="${c.file}.mp4" type="video/mp4"><track kind="subtitles" srclang="en" label="English" src="${c.file}.vtt" default>`;
+  v.load(); if (play) v.play().catch(() => {});
+  document.getElementById('t').textContent = `${i + 1}. ${c.title}`;
+  document.getElementById('r').textContent = `${c.role} · ${c.sub}`;
+  document.getElementById('b').innerHTML = c.bullets.map(b => `<li>${b}</li>`).join('');
+  document.getElementById('g').href = `../../user-guide/index.html#${c.guide}`;
+  document.getElementById('d').href = `${c.file}.mp4`; document.getElementById('s').href = `${c.file}.srt`;
+  btns.forEach((b, j) => b.classList.toggle('on', j === i));
+  history.replaceState(null, '', '#' + c.file.slice(0, 3));
+}
+btns.forEach((b, i) => b.addEventListener('click', () => load(i, true)));
+v.addEventListener('ended', () => { if (cur < C.length - 1) load(cur + 1, true); });
+const h = location.hash.slice(1); const start = C.findIndex(c => c.file.startsWith(h));
+load(start >= 0 ? start : 0, false);
+</script>
+</body>
+</html>

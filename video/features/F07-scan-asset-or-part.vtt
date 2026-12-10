@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.190
+Feature 7. Scanning.
+
+2
+00:00:03.540 --> 00:00:06.485
+How to find an asset or a part by scanning its tag.
+
+3
+00:00:08.085 --> 00:00:10.200
+Alex taps Scan in the bottom bar.
+
+4
+00:00:10.550 --> 00:00:13.540
+Alex can choose Scan asset, or Scan part.
+
+5
+00:00:13.890 --> 00:00:20.265
+On a real phone, the camera reads the tag. In the demo, tapping an asset under Quick pick simulates the scan.
+
+6
+00:00:20.615 --> 00:00:24.460
+Alex can also type a tag, or filter the list by tag or name.
+
+7
+00:00:24.810 --> 00:00:28.700
+Alex picks inbound conveyor drive CNV-NDC-014.
+
+8
+00:00:29.050 --> 00:00:32.530
+The asset opens with its details, location, and criticality.
+
+9
+00:00:32.880 --> 00:00:38.075
+Open work orders lists the jobs on this asset. Tapping one starts or continues the job.
+
+10
+00:00:38.425 --> 00:00:41.725
+Recent readings and history show what happened on this asset before.
+
+11
+00:00:42.075 --> 00:00:46.570
+Alex only sees assets from sites Alex can access, so Northgate only.
+
+12
+00:00:46.920 --> 00:00:50.325
+Now Scan part. Alex enters a part barcode.
+
+13
+00:00:50.675 --> 00:00:54.655
+The part shows its stock on hand, reorder point, and supplier lead time.
+
+14
+00:00:55.005 --> 00:01:00.470
+When a part is fitted during a job, it is added under Parts used on the work order, as feature 3 shows.

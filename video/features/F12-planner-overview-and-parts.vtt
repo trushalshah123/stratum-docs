@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:04.830
+Feature 12. The planner overview, and parts reorder risk.
+
+2
+00:00:05.180 --> 00:00:08.805
+What the planner checks every day, and how reorder risk is worked out.
+
+3
+00:00:10.405 --> 00:00:15.000
+Priya Shah is the planner and supervisor. The Overview opens after sign in.
+
+4
+00:00:15.350 --> 00:00:24.030
+The cards count pending corrective work, items that need review, pending sync, high reorder risk parts, short guides awaiting approval, and open escalations.
+
+5
+00:00:24.380 --> 00:00:29.570
+Documented exceptions lists every update a technician confirmed with missing fields, and the reason given.
+
+6
+00:00:29.920 --> 00:00:33.600
+An exception is only possible when the admin allows it for that work type.
+
+7
+00:00:33.950 --> 00:00:37.370
+Recent shift handovers shows whether each handover was acknowledged.
+
+8
+00:00:37.720 --> 00:00:39.715
+The left menu opens each area.
+
+9
+00:00:40.065 --> 00:00:42.400
+Priya opens Parts and reorder risk.
+
+10
+00:00:42.750 --> 00:00:50.720
+At the top is the formula. Projected stock equals on hand, minus planned demand, minus average daily usage times the supplier lead time.
+
+11
+00:00:51.070 --> 00:00:55.255
+The Reorder risk column shows High reorder risk, Watch, or OK.
+
+12
+00:00:55.605 --> 00:01:01.695
+High means projected stock reaches zero or below during the lead time. Watch means it is at or below the reorder point.
+
+13
+00:01:02.045 --> 00:01:06.235
+Each part has a reason in plain words, so Priya knows what to order and why.
+
+14
+00:01:06.585 --> 00:01:09.015
+The filter shows one risk level at a time.
+
+15
+00:01:09.365 --> 00:01:14.900
+This rule is fixed, not AI. It uses the parts data that technicians record on each job.
